@@ -20,7 +20,7 @@ build:
 ci: lint test docs build
 
 ci-docker:
-	docker run --rm -v "$(CURDIR):/work" -w /work -e UV_PROJECT_ENVIRONMENT=/tmp/tf-venv python:3.12 sh -c "pip install uv && uv sync --frozen --all-groups && make ci"
+	docker run --rm -v "$(CURDIR):/work" -w /work -e UV_PROJECT_ENVIRONMENT=/tmp/tf-venv python:3.13 sh -c "pip install uv && uv sync --frozen --all-groups && make ci"
 
 tables:
 	uv run tf-inference generate --alpha $(ALPHAS) --output src/tf_inference/data
