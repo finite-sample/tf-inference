@@ -27,7 +27,7 @@ guarantee or a remedy for invalid instruments.
 
 ## Installation
 
-Install with Python 3.12 or later:
+Install with Python 3.13 or later:
 
     python -m pip install tf-inference
 
@@ -221,7 +221,7 @@ Rebuild the bundled constants from scratch:
 
     make tables
 
-`make ci-docker` uses the standard `python:3.12` image. Documentation
+`make ci-docker` uses the standard `python:3.13` image. Documentation
 includes this README directly; it is not maintained as a second copy.
 
 ## Scope and integration

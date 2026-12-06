@@ -7,7 +7,7 @@ name = "tf-inference"
 version = "0.1.0"
 description = "Numerically constructed tF critical values for single-instrument IV inference"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 license = "MIT"
 authors = [{name = "Gaurav Sood"}]
 keywords = ["instrumental variables", "weak instruments", "econometrics", "inference", "tF"]
@@ -34,7 +34,7 @@ xfail_strict = true
 
 [tool.ruff]
 line-length = 88
-target-version = "py312"
+target-version = "py313"
 
 [tool.ruff.lint]
 external = ["DOC"]
