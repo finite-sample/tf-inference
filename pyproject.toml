@@ -5,13 +5,13 @@ build-backend = "uv_build"
 [project]
 name = "tf-inference"
 version = "0.1.0"
-description = "Numerically constructed tF critical values for single-instrument IV inference"
+description = "Valid t-tests for IV estimates with one instrument: tF critical values and confidence intervals in Python"
 readme = "README.md"
 requires-python = ">=3.13"
 license = "MIT"
 authors = [{name = "Gaurav Sood"}]
 keywords = ["instrumental variables", "weak instruments", "econometrics", "inference", "tF"]
-classifiers = ["Development Status :: 3 - Alpha", "Intended Audience :: Science/Research", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering :: Mathematics"]
+classifiers = ["Development Status :: 3 - Alpha", "Intended Audience :: Science/Research", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering :: Mathematics", "Topic :: Scientific/Engineering :: Information Analysis"]
 dependencies = ["numpy>=2.1.0", "scipy>=1.14.1", "pyarrow>=18"]
 license-files = ["LICENSE"]
 
@@ -23,6 +23,7 @@ Homepage = "https://github.com/finite-sample/tf-inference"
 Repository = "https://github.com/finite-sample/tf-inference"
 Issues = "https://github.com/finite-sample/tf-inference/issues"
 Documentation = "https://github.com/finite-sample/tf-inference#readme"
+Changelog = "https://github.com/finite-sample/tf-inference/blob/main/CHANGELOG.md"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
