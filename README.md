@@ -1,4 +1,4 @@
-# tf-inference
+# tf-inference: valid t-tests for IV estimates with one instrument
 
 ![PyPI](https://img.shields.io/pypi/v/tf-inference.svg)
 [![CI](https://github.com/finite-sample/tf-inference/actions/workflows/ci.yml/badge.svg)](https://github.com/finite-sample/tf-inference/actions/workflows/ci.yml)
