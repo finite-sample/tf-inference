@@ -2,13 +2,15 @@
 
 from dataclasses import dataclass
 from math import isfinite
-from typing import cast
+from typing import TYPE_CHECKING, cast
 
 import numpy as np
-from numpy.typing import ArrayLike
 from scipy.interpolate import PchipInterpolator
 from scipy.optimize import OptimizeResult, brentq, minimize_scalar
 from scipy.special import ndtr, ndtri
+
+if TYPE_CHECKING:
+    from numpy.typing import ArrayLike
 
 
 class ConvergenceError(RuntimeError):
