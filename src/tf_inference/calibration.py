@@ -2,14 +2,16 @@
 
 from dataclasses import asdict, dataclass
 from math import isfinite
-from typing import cast
+from typing import TYPE_CHECKING, cast
 
 import numpy as np
-from numpy.typing import ArrayLike
 from scipy.optimize import OptimizeResult, brentq, minimize, minimize_scalar
 
 from .curve import ConvergenceError, Curve, construct_curve
 from .probability import rejection_probability
+
+if TYPE_CHECKING:
+    from numpy.typing import ArrayLike
 
 
 @dataclass(frozen=True)

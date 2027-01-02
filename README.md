@@ -27,7 +27,7 @@ guarantee or a remedy for invalid instruments.
 
 ## Installation
 
-Install with Python 3.13 or later:
+Install with Python 3.14 or later:
 
     python -m pip install tf-inference
 

@@ -7,12 +7,12 @@ name = "tf-inference"
 version = "0.1.0"
 description = "Valid t-tests for IV estimates with one instrument: tF critical values and confidence intervals in Python"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.14"
 license = "MIT"
 authors = [{name = "Gaurav Sood"}]
 keywords = ["instrumental variables", "weak instruments", "econometrics", "inference", "tF"]
 classifiers = ["Development Status :: 3 - Alpha", "Intended Audience :: Science/Research", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering :: Mathematics", "Topic :: Scientific/Engineering :: Information Analysis"]
-dependencies = ["numpy>=2.1.0", "scipy>=1.14.1", "pyarrow>=18"]
+dependencies = ["numpy>=2.3.2", "scipy>=1.16.1", "pyarrow>=22.0.0"]
 license-files = ["LICENSE"]
 
 [project.scripts]
@@ -35,7 +35,7 @@ xfail_strict = true
 
 [tool.ruff]
 line-length = 88
-target-version = "py313"
+target-version = "py314"
 
 [tool.ruff.lint]
 external = ["DOC"]
